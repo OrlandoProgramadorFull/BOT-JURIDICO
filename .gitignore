@@ -1,0 +1,18 @@
+# segredos (senhas do Projudi/KL) - use config.exemplo.ini como modelo
+config.ini
+
+# sessão logada do navegador
+perfil_navegador/
+
+# dados de processos e partes (sensíveis)
+leitura_projudi.json
+kl_snapshot.json
+kl_todos.json
+relatorios/
+mapa/
+*.log
+*.xlsx
+
+# python
+__pycache__/
+*.pyc
